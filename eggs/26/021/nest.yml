@@ -1,0 +1,12 @@
+url: https://github.com/COSBlab/Ubi_complex/archive/refs/heads/main.zip 
+pname: Integrative Structural Modeling of the Ubi Complex 
+category: bio 
+keyw: cryo-EM, ensemble modeling, EMMIVox, single-structure refinement 
+plumed_version: 2.9
+contributor: Samiran Sen 
+doi: unpublished
+history:
+  2026-12-02:
+instructions: >
+ All simulations were performed with GROMACS v2022.5 equipped with PLUMED v2.9. 
+ 
