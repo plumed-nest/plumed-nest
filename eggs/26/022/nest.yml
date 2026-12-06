@@ -1,0 +1,12 @@
+url: https://github.com/XDT-UCL/amyloid_beta_40v42_nmr_md/archive/refs/heads/main.zip
+pname: Monomeric Aβ40 and Aβ42 share similar solvation profiles but differ subtly in C-terminal structural propensity 
+category: bio 
+keyw: amyloid-beta, Abeta40, Abeta42, AB40, AB42, intrinsically disordered protein, parallel-bias metadynamics, PBMetaD, multiple walkers, Alzheimer's disease, solvent accessibility, beta-sheet propensity, CHARMM22 
+plumed_version: 2.9
+contributor: Gabriella T. Heller 
+doi: unpublished
+history:
+  2026-12-06:
+instructions: >
+ Aβ40 (100 walkers, 306.8 ns per walker, 30.68 µs accumulated) and Aβ42 (100 walkers, 309.8 ns per walker, 30.98 µs accumulated). CHARMM22*/TIP3P at 278 K, 4 fs timestep. Convergence was assessed by blocking analysis on all six CVs. Analysis notebooks and the processed NMR data the simulations are compared against can be found on github.
+ 
