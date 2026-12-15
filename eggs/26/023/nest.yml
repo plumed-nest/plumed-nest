@@ -1,0 +1,12 @@
+url: https://github.com/computational-chemistry-uva/nanoplastics_vs_VE-cadherin/archive/refs/heads/main.zip 
+pname: Toward computational risk assessment of nanoplastic impact on protein function. The case of vascular endothelial cadherin 
+category: bio 
+keyw: umbrella sampling, cadherin, nanoplastic 
+plumed_version: 2.9
+contributor: Alberto Pérez de Alba Ortíz 
+doi: 10.26434/chemrxiv.15006902/v1 
+history:
+  2026-12-15:
+instructions: >
+ Using GROMACS 2020.4, PLUMED files where used to analyze and bias the center-of-mass distance between the two EC1 domains of a VE-cadherin dimer in the presence of anionic polystyrene nanoplastic chains of various lengths.
+ 
