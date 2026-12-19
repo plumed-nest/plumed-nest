@@ -1,12 +1,12 @@
-url: https://alex-zhilkin.github.io/assets/data/chignolin-plumed-wt.zip 
-pname: Chignolin (CLN025) unfolding kinetics with CV-FEST and HLDA — wild-type reference-frame example 
+url: https://raw.githubusercontent.com/alex-zhilkin/alex-zhilkin.github.io/4618849d61d21e14a27ddc54033da4a6275f018f/assets/data/chignolin-plumed-hlda-38.zip 
+pname: Guiding Peptide Kinetics via Collective-Variable Tuning of Free-Energy Barriers — Chignolin HLDA inputs for wild type and 37 mutants 
 category: bio 
 keyw: Chignolin, CLN025, CV-FEST, HLDA, collective variables, peptide unfolding, infrequent metadynamics 
 plumed_version: 2.11
 contributor: Alexander Zhilkin 
 doi: 10.1021/acs.jctc.6c00418 
 history:
-  2026-12-18:
+  2026-12-19: updated submission
 instructions: >
- This example evaluates the wild-type HLDA collective variable on one CLN025 reference frame. Unzip the archive and run the following command in the extracted directory with PLUMED and its molfile PDB reader enabled. `plumed driver --mf_pdb WT.pdb --plumed plumed.dat --kt 2.49`.  The main input plumed.dat includes base.dat. In COLVAR_0, the first data row should give hlda approximately 0.065677 and rmsd 0. This checks the collective variable on one frame. Estimating unfolding times requires the full analysis. Code and processed data can be found [here](https://doi.org/10.5281/zenodo.18864706) and raw trajectories are indexed [here](https://doi.org/10.5281/zenodo.21933093).
+ The archive contains 38 independent PLUMED inputs, one for wild type and one for each of the 37 mutants listed in Table S1. Each system folder contains plumed.dat, base.dat and reference.pdb. Unzip and run python3 check.py from the top directory with Python 3.8+ and PLUMED on PATH, including the molfile PDB reader. This checks each input and evaluates its HLDA collective variable on its own reference frame. The README documents the single-system command, expected values and three atom-range adjustments. These checks cover one frame per system. The kinetic analysis and raw trajectories are available [here](https://doi.org/10.5281/zenodo.18864706) and [here](https://doi.org/10.5281/zenodo.21933093). 
  
