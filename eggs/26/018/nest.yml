@@ -1,4 +1,4 @@
-url: https://github.com/d-SEAMS/dseams-plumed/releases/download/v0.4.1/dseams-plumed-v0.4.1-nest.zip 
+url: https://github.com/d-SEAMS/dseams-plumed/releases/download/v0.5.6/dseams-plumed-v0.5.6-nest.zip 
 pname: d-SEAMS cage counts 
 category: methods
 keyw: ice, nucleation, cages, CHILL+, hydrate, brine, topology 
@@ -6,7 +6,8 @@ plumed_version: 2.9
 contributor: Rohit Goswami 
 doi: 10.1021/acs.jcim.0c00031
 history:
-  2026-11-17:
+  2026-11-17: first submission
+  2026-12-27: udpated version
 instructions: >
- DSEAMS_CAGES is the d-SEAMS topological ice score as a PLUMED action with no derivatives. The three actions in plumed.dat score ice nucleation, a brine front, and the filled cages of a methane hydrate. PLUMED 2.9 or later. Build libdseams_plumed.so from [here](https://github.com/d-SEAMS/dseams-plumed) at tag v0.4.0 against seams-core v2.14.0.
- 
+ DSEAMS_CAGES is the d-SEAMS topological ice score as a PLUMED action with no derivatives. The three actions in plumed.dat score ice nucleation, a brine front, and the filled cages of a methane hydrate. It needs PLUMED 2.10 or later with a C++17 compiler. LOAD FILE=dseams_plumed.cpp compiles the generated action and the required seams-core v2.14.0 implementation from the archive; no installed d-SEAMS library is required. Run it in the unpacked directory with `plumed driver --plumed plumed.dat --ixyz frame.xyz --length-units A`. The included frame.xyz runs all three actions, and reference/ holds the expected ICE, BRINE, and HYDRATE files. ATOMS is one oxygen per water, IONS one atom per ion, and GUESTS one atom per guest. 
+
